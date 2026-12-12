@@ -1,4 +1,4 @@
-# TrenchMansHand
+# Trench Man‘s Hand
 
 Notes on how to use Trench Crusade rules for Western skirmishing (like Dead Man’s Hand).
 
@@ -11,9 +11,9 @@ Notes on how to use Trench Crusade rules for Western skirmishing (like Dead Man�
 * Melee Weapons - Sword/Axe, Knife (replaces Trench Club), Improvised Weapon ( replaces Trench Knife) 
 * Equipment - Mountaineer Kit, Musical Instrument, Shovel, Troop Flag, Horse (??)
 
-There is a lot of battle kit that is not anachronistic but is unthematic: the Kelly Gang used Reinforced Armor and John Brown used a Broadsword. Use your judgement! Do the right thing! 
+There‘s a lot of battle kit that is not anachronistic but is unthematic: the Kelly Gang used Reinforced Armor and John Brown used a Broadsword. If it’s right to lift a battlekit item not listed here: do so. Use your judgement! Do the right thing! Have some self-respect! 
 
-For most posses - the number of models with a pistol or without any ranged weapon must outnumber the number of models with any other kind of ranged weapon. 
+For most posses: the number of models with a pistol or without any ranged weapon must equal or outnumber the number of models with any non-pistol ranged weapon. Additionally most models should limit themselves to no more than 1 ranged and 1 melee weapon.
 
 # Warband Entries
 
