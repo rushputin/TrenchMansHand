@@ -1,4 +1,4 @@
-# TrenchMansHan
+# TrenchMansHand
 
 Notes on how to use Trench Crusade rules for Western skirmishing (like Dead Man’s Hand).
 
